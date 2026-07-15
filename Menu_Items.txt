@@ -1,0 +1,90 @@
+<-----------Drink Menu----------->
+Coffee:
+	Espresso - Concentrated coffee.
+	Double Espresso - Double shot of espresso.
+	Latte - Espresso with steamed milk.
+	Americano - Espresso diluted with water.
+	Macchiato - Espresso shot and foam.
+	Cappucino - Espresso shot with steamed milk and milk foam.
+	Mocha - Espresso, chocolate, and steamed milk.
+	
+Coffee Flavor Add-ins:
+	Vanilla
+	White Chocolate
+	Caramel
+	Peppermint
+	Chocolate
+	Cinnamon
+	Almond
+	Lavender
+	Honey
+	Brown Sugar
+	Hazelnut
+	Coconut
+
+Milk Types:
+	Whole Milk
+	2% Milk
+	Non-Fat Milk
+	Almond Milk
+	Oat Milk
+	Coconut Milk
+	
+Tea:
+	Black Tea:
+		Assam - Malty and full-bodied black tea.
+		Darjeeling - A light-bodied and smooth black tea.
+		Ceylon - Sri Lanka classic black tea. Bright, citrusy, and clean.
+		English Breakfast - A strong blended black tea. Goes well with milk.
+		Earl Grey - Black tea with bergamot oil. Citrusy and aromatic.
+		Masala Chai - A rich and warming black tea with cinnamon, cardamom, cloves, black pepper, and ginger. Tastes good with or without milk.
+		
+	Green Tea:
+		Matcha - Ground Japanese green tea.
+		Matcha Latte - Matcha with steamed milk.
+		Gunpowder Green Tea - Chinese green tea. Smoky and slightly bitter.
+		Moroccan Mint Tea - Gunpowder green tea, mint, and sugar. A mild sweet aromatic tea.
+		Sencha - A sweet and slightly nutty green tea.
+		Jasmine Green Tea - Green tea scented with jasmine blossoms.
+	
+	Herbal Tea:
+		Chamomile - A light and calming tea.
+		Mint - A strong minty aromatic tea.
+		Hibiscus -  A tart tea that is amazing both iced and hot.
+		Rooibos - A naturally sweet, nutty, and earthy tea.
+
+Other Drinks:
+	Hot Chocolate
+	Italian Soda
+	
+<-----------Food Menu----------->
+Sandwiches:
+	Turkey Avocado Melt - Turkey, white cheddar, avacado, cilantro, sweet peppers, and chipolte aioli on cibatta bread.
+	BLT - Applewood bacon, Lettuce, and Tomato sandwich with sourdough bread and artisan mayo. 
+	Cuban - A ham and swiss sandwich with a house special mustard and pickles on cibatta bread.
+	Grilled Cheese - Mozzarella cheese, swiss Cheese, and smoked gouda on sourdough bread.
+
+Soups:
+	Chicken Noodle Soup -  A classic chicken noodle soup
+	Spinach Artichoke Soup - A creamy soup with a mixture of savory spinach and artichoke.
+	Tomato Soup - Tomatoes pureed with cream with red pepper and oregano.
+	
+Sweets:
+	Croissant - A light flaky and buttery treat.
+	Chocolate Croissant - A flaky croissant with a chocolate middle.
+	Blueberry Muffin - A classic blueberry muffin topped with a sweet streusel.
+	Chocolate Chip Cookie - Classic chocolate chip cookie.
+	Cinnamon Roll - Rolled danigh dough with cinnamon sugar and topped with cream cheese icing.
+	
+<-----------Seasonal Menu----------->
+Drinks:
+	Strawberry Matcha - A matcha latte layered with strawberry puree.
+	Coconut Cream Latte - Espresso with coconut and vanilla syrup, milk, and whipped cream with toasted coconut.
+	Strawberry Basil Lemonade - Strawberry puree and a basil syrup combined with lemon juice and sparkling water.
+	Peach Iced Tea - Iced tea with peach infusion and peach pieces.
+
+Sweets: 
+	Peach Cheesecake - Vanilla cheese cake topped with peach marmalade.
+	
+Soup:
+	Black Bean Soup - A blend of black beans, garlic powder, celery, onion, and red bell peppers seasoned with cumin, oregano, and ground red pepper. 

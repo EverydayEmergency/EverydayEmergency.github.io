@@ -1,0 +1,257 @@
+@charset "utf-8";
+
+/* 
+	
+*/
+
+.banner {
+		text-align: center;
+}
+
+.menu-button {
+	text-align: center;
+	padding: 1.25em 1.5em;
+	border-radius: 0.5em;
+	border:2px solid #8b5e3c;
+	background-color: #6d4127;
+	color: #F5F0E8;
+	font-size: 1.25rem;
+	margin: 0em 1.5em;
+	text-decoration: none;
+	transition:.2s;
+}
+
+/*
+	=================================
+	Mobile Styles: 0px to 480px
+	=================================
+*/
+@media only screen and (max-width: 480px ) {
+	.banner-content {
+		display: flex;
+		flex-flow: wrap;
+		justify-content: center;
+		align-items: center;
+	}
+	
+	.banner-content h1, p {
+		flex: 0 0 100%;
+		margin: 1rem;
+	}
+	
+	.menu-button {
+		flex: 0 0 200px;
+		margin: 1rem 0rem 0rem 0rem;
+	}
+	
+	
+	.banner h1 {
+		margin-top: 20px;
+		margin-bottom: 20px;
+		font-size: 3rem;
+	}
+
+	/* Menu Items Section */
+    .menu {
+		text-align: center;
+        padding: 5px 10px;
+    }
+
+    .menu h2 {
+		padding: 10px 20px;
+        font-size: 1.8rem;
+    }
+	
+	.menu h3 {
+		padding: 5px 20px;
+		font-size: 1.2rem;
+	}
+	
+    .menu-items {
+        display: flex;
+		justify-content: center;
+		gap: 10px;
+		flex-wrap: wrap;
+		flex-direction: column;
+        align-items: center;
+    }
+	
+	.menu-card {
+		background-color: #5c3b28;
+		padding: 25px;
+		width: 70%;
+		border-radius: 10px;
+	}
+
+    .menu-card img{
+        width: 100%;
+        max-width: 320px;
+		border-radius: 5px;
+    }
+}
+
+/*
+	=================================
+	Tablet Styles: 481px and greater
+	=================================
+*/
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+	/* Banner Section */
+	.banner h1 {
+		margin-top: 20px;
+		margin-bottom: 20px;
+		font-size: 3rem;
+	}
+
+	/* Menu Items Section */
+    .menu {
+		text-align: center;
+        padding: 5px 10px;
+    }
+
+    .menu h2 {
+		padding: 10px 20px;
+        font-size: 1.8rem;
+    }
+	
+	.menu h3 {
+		padding: 5px 20px;
+		font-size: 1.2rem;
+	}
+	
+    .menu-items {
+        display: flex;
+		justify-content: center;
+		gap: 10px;
+		flex-wrap: wrap;
+		flex-direction: column;
+        align-items: center;
+    }
+	
+	.menu-card {
+		background-color: #5c3b28;
+		padding: 15px 10px;
+		width: 70%;
+		border-radius: 10px;
+	}
+
+    .menu-card img{
+        width: 100%;
+        max-width: 320px;
+		border-radius: 5px;
+    }
+}
+
+/*
+	=================================
+	Desktop Styles: 769px and greater
+	=================================
+*/
+@media only screen and (min-width: 769px ) {
+	/* Banner Section */
+	.banner {
+		text-align: center;
+		margin:2rem 0rem 4rem 0rem;
+	}
+
+	.banner h1 {
+		margin-top: 30px;
+		margin-bottom: 30px;	
+		font-size:3.5rem;
+		letter-spacing:.05em;
+
+	}
+
+	.banner p{
+		line-height:1.7;
+	}
+	
+	.banner img {
+		width: 100%;
+		height: 5%;
+	}
+	
+	.banner-content {
+		display: flex;
+		flex-flow: wrap;
+		justify-content: center;
+		align-items: center;
+	}
+	
+	.banner-content h1, p {
+		flex: 0 0 100%;
+		margin: 1rem;
+	}
+	
+	.menu-button {
+		flex: 0 0 200px;
+		margin: 1rem 0rem 0rem 0rem;
+	}
+	
+	/* Menu Items Section */
+	.menu {
+		margin: 0em 1.5em;
+		text-align: center;
+		padding:3rem;
+	}
+	
+	section.menu{
+		background-color:#2B1B12;
+		border-radius:.5em;
+	}
+	
+	.menu h2 {
+		text-transform:uppercase;
+		letter-spacing:.15em;
+		border-bottom:4px solid #F5F0E8;
+		display:inline-block;
+		padding-bottom:0.5rem;
+		font-size: 2.25rem;
+	}
+
+	.menu h3 {
+		margin-top: 10px;
+		margin-bottom: 10px;
+		font-size: 26px;
+	}
+	
+	.menu-content {
+		display: block;
+		border-radius: 0.5em;
+		padding: 2em;
+		background-color: #5E3B27;
+	}
+	
+	.menu-items {
+		display:grid;
+		grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+		gap:2rem;
+	}
+
+	.menu-card {
+		background-color:#73503A;
+		border:1px solid #B98D67;
+		border-radius: 1rem;
+		box-shadow:0 4px 12px rgba(0,0,0,.3);
+		overflow:hidden;
+		padding:1.5rem;;
+	}
+	
+	.menu-card:hover{
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+	}
+
+	.menu-card img {
+		width:100%;
+		aspect-ratio:4/3;
+		object-fit:cover;
+		border-radius:12px;
+		border:2px solid #B98D67;
+	}
+	
+	.menu-info{
+		display:grid;
+		gap:.75rem;
+	}
+}

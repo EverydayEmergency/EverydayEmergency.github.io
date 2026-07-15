@@ -1,0 +1,195 @@
+@charset "utf-8";
+
+/* 
+	
+*/
+
+/* Text Styles */
+h1, h2, h3, h4, h5, h6 {
+	font-family: Playfair Display, Helvetica, sans-serif;
+}
+
+p {
+	font-family: Lato, Helvetica, sans-serif;
+}
+
+/* HTML and Body Styles */
+
+body {
+    background-color: #3b2416;
+    color: #F5F0E8;
+    font-family: Lato, Helvetica, sans-serif;
+}
+
+
+a#navicon {
+	display: none;
+}
+
+/*
+	=================================
+	Mobile Styles: 0px to 480px
+	=================================
+*/
+@media only screen and (max-width: 480px ) {
+	a#navicon {
+		display: block;
+	}
+	
+	a#navicon img{
+		max-width: 40px;
+	}
+	
+	nav {
+        flex-direction: column;
+        padding: 10px;
+		background-color: #5c3b28;
+    }
+	
+	nav.horizontalNavigation ul {
+		display:none;
+	}
+	
+	nav ul li a {
+		text-decoration: none;
+		color: #f5e6d3;
+		font-size: 18px;
+	}
+	
+	a#navicon:hover+ul, nav.horizontalNavigation ul:hover {
+		display: block;
+	}
+	
+    .logo {
+		display: none;
+    }
+	
+	footer {
+		text-align: center;
+		padding: 15px;
+		background-color: #2a170d;
+        font-size: 0.9rem;
+	}
+}
+
+/*
+	=================================
+	Tablet Styles: 481px and greater
+	=================================
+*/
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+	a#navicon {
+		display: block;
+	}
+	
+	a#navicon img{
+		max-width: 40px;
+	}
+	
+	nav {
+        flex-direction: column;
+        padding: 10px;
+		background-color: #5c3b28;
+    }
+	
+	nav.horizontalNavigation ul {
+		display:none;
+	}
+	
+	nav ul li a {
+		text-decoration: none;
+		color: #f5e6d3;
+		font-size: 18px;
+	}
+	
+	a#navicon:hover+ul, nav.horizontalNavigation ul:hover {
+		display: block;
+	}
+	
+    .logo {
+		display: none;
+    }
+
+    footer {
+		text-align: center;
+		padding: 15px;
+		background-color: #2a170d;
+        font-size: 0.9rem;
+	}
+}
+
+/*
+	=================================
+	Desktop Styles: 769px and greater
+	=================================
+*/
+@media only screen and (min-width: 769px ) {
+	/* Navigation Bar */
+	nav {
+		background-color: #2a170d;
+		display: flex;
+		align-items: center;
+		padding-left: 15px;
+		padding-right: 15px;
+		padding-top: 10px;
+	}
+
+	.logo {
+		max-width: 90px;
+		flex: 1 1 auto;
+	}
+	
+	nav > h1 {
+		display: inline-flex;
+		flex: 2 1 auto;
+		justify-content: flex-start;
+		padding-left: 20px;
+		font-size: 34px;
+		
+	}
+	
+	nav ul {
+		flex: 4 1 auto;
+		list-style: none;
+		display: inline-flex;
+		align-items: center;
+		justify-content: flex-end;
+	}
+
+	nav ul li {
+		margin-left: 25px;
+	}
+
+	nav ul li a {
+		text-decoration: none;
+		color: #f5e6d3;
+		font-size: 18px;
+	}
+
+	nav ul li a:hover {
+		color: #d4a373;
+	}
+
+	.orderButton {
+		display: inline-flex;
+		padding: 15px 20px;
+		background-color: #8b5e3c;
+		color: white;
+		text-decoration: none;
+		border-radius: 6px;
+	}
+
+	.orderButton:hover {
+		background-color: #a9744f;
+		transition:.2s;
+	}
+
+	/* Footer */
+
+	footer {
+		text-align: center;
+		padding: 20px;
+		background-color: #2a170d;
+		margin-top: 50px;
+	}
+}
